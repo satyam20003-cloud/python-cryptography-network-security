@@ -135,3 +135,36 @@ A companion Python script that inspects network traffic payloads to distinguish 
 git clone [https://github.com/satyam20003-cloud/python-cryptography-network-security.git](https://github.com/satyam20003-cloud/python-cryptography-network-security.git)
 cd python-cryptography-network-security
 ```
+
+### 2. Install Required Dependency
+```bash
+pip install cryptography
+```
+
+### 3. Execute Individual Modules
+
+
+#### Task A: Symmetric Encryption (AES/3DES, ECB vs CBC)
+```bash
+python task_A.py
+```
+
+#### Task B: RSA, SHA-256 Integrity & Digital Signatures
+```bash
+python task_B.py
+```
+
+#### Task C: Diffie-Hellman Key Exchange & MITM Simulation
+```bash
+python task_C.py
+```
+
+#### Task D: X.509 Certificates & Kerberos Authentication
+```bash
+python task_D.py
+```
+#### Companion Network Packet Inspector
+
+```bash
+python network_packet_inspector.py
+```
