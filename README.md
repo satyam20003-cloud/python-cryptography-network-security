@@ -164,12 +164,13 @@ python task_C.py
 python task_D.py
 ```
 
-## Author
-**Satyam Mishra**
-
-**B.E. Computer Science & Engineering, C.K. Pithawala College of Engineering & Technology (CKPCET), GTU**
 #### Companion Network Packet Inspector
 
 ```bash
 python network_packet_inspector.py
 ```
+
+## Author
+**Satyam Mishra**
+
+**B.E. Computer Science & Engineering, C.K. Pithawala College of Engineering & Technology (CKPCET), GTU**
