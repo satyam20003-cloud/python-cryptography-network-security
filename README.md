@@ -62,3 +62,76 @@ python-cryptography-network-security/
 ├── task_D.py                             # X.509 certificate infrastructure & Kerberos authentication
 ├── tasks_d.py                            # Extended/auxiliary implementation for Task D
 └── README.md                             # Project documentation
+```
+
+## Visual Outputs & Module Breakdown
+
+### Task A: Symmetric Cryptography (`task_A.py`)
+Demonstrates symmetric block ciphers (**AES** and **3DES**) and illustrates why **Electronic Codebook (ECB)** mode leaks visual patterns compared to **Cipher Block Chaining (CBC)** mode when encrypting structured data and images.
+
+#### Side-by-Side Comparison (`ecb_vs_cbc_comparison.png`)
+![ECB vs CBC Visual Comparison](ecb_vs_cbc_comparison.png)
+
+#### Cipher & Mode Execution Outputs
+| AES vs. 3DES | ECB vs. CBC Mode |
+| :---: | :---: |
+| ![AES vs 3DES Output](cryptography_Outputs/AES_3DES.png) | ![ECB vs CBC Output](cryptography_Outputs/ECB_VS_CBC_MODE.png) |
+
+---
+
+### Task B: Asymmetric Cryptography, Integrity & Signatures (`task_B.py`)
+Implements **RSA encryption/decryption**, **SHA-256 hashing** for message integrity verification, and **Digital Signatures** for sender authentication using the sample payload in `financial_payload.txt`.
+
+| RSA Algorithm Workflow | SHA-256 Integrity Check |
+| :---: | :---: |
+| ![RSA Algorithm Output](cryptography_Outputs/RSA_ALGORITHM-TRACK.png) | ![SHA-256 Integrity Output](cryptography_Outputs/SHA256(Integrity_Check).png) |
+
+| Digital Signature Authentication | Task B Summary |
+| :---: | :---: |
+| ![Digital Signature Output](cryptography_Outputs/Authentication(Digital_Signature).png) | ![Task B Conclusion](cryptography_Outputs/Conclusion_taskB.png) |
+
+---
+
+### Task C: Key Exchange & Man-in-the-Middle Attack (`task_C.py`)
+Simulates **Diffie-Hellman key exchange** over an insecure channel to establish a shared secret, alongside a **Man-in-the-Middle (MITM)** attack demonstration showing the risk of unauthenticated key exchange.
+
+| Diffie-Hellman Key Exchange | Man-in-the-Middle (MITM) Attack |
+| :---: | :---: |
+| ![Diffie-Hellman Output](cryptography_Outputs/DEFFEI_HELLMEN_KEY_EXCHANGE.png) | ![MITM Attack Output](cryptography_Outputs/Man_in_Middle_Attack.png) |
+
+![Task C Conclusion](cryptography_Outputs/Conclusion_taskC.png)
+
+---
+
+### Task D: PKI, X.509 Certificates & Kerberos (`task_D.py` / `tasks_d.py`)
+Explores real-world authentication and trust frameworks using **`sender_certificate.crt`** for **X.509 Public Key Infrastructure (PKI)** validation and **Kerberos** ticket-based authentication.
+
+| X.509 Certificate Infrastructure | Kerberos Authentication |
+| :---: | :---: |
+| ![X.509 Output](cryptography_Outputs/X.509_Certificate_Infrastructure.png) | ![Kerberos Output](cryptography_Outputs/Kerberosis_Authentication.png) |
+
+![Task D Conclusion](cryptography_Outputs/Conclusion_taskD.png)
+
+---
+
+### Network Packet Inspector (`network_packet_inspector.py`)
+A companion Python script that inspects network traffic payloads to distinguish between plaintext and encrypted transmissions, reinforcing how cryptographic layers protect confidentiality in transit.
+
+---
+
+## Tech Stack
+
+- **Language:** Python 3.x
+- **Libraries:** `cryptography` (and standard Python networking/file-handling modules)
+- **Artifacts:** X.509 Certificate (`.crt`), structured test payload (`.txt`), visual PNG outputs
+- **Environment:** VS Code on Windows
+
+---
+
+## How to Run
+
+### 1. Clone the Repository
+```bash
+git clone [https://github.com/satyam20003-cloud/python-cryptography-network-security.git](https://github.com/satyam20003-cloud/python-cryptography-network-security.git)
+cd python-cryptography-network-security
+```
