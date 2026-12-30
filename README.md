@@ -1,6 +1,6 @@
 # Python Cryptography & Network Security Suite
 
-A comprehensive, hands-on implementation of modern cryptographic primitives, secure key-exchange protocols, authentication architectures, and packet-level network inspection built in Python for my B.E. Computer Engineering **Information Security** coursework (CKPCET, GTU).
+A comprehensive, hands-on implementation of modern cryptographic primitives, secure key-exchange protocols, authentication architectures, and packet-level network inspection built in Python for my  **Information Security** coursework .
 
 ---
 
